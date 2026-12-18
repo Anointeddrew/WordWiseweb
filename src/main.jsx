@@ -36,7 +36,7 @@ function Privacy() {
     <h2>7. Children's Privacy</h2><p>WordWise is a general vocabulary-learning app and is not designed to collect personal information from children. Because the app does not require account registration and its learning progress is stored locally, we do not knowingly collect personal information from children.</p>
     <h2>8. Security</h2><p>We aim to keep the app simple and privacy-conscious. As locally stored data is kept on your device, please use your device's security features to protect access to it.</p>
     <h2>9. Changes to This Policy</h2><p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated “Last updated” date.</p>
-    <h2>10. Contact</h2><p>If you have questions about this Privacy Policy, contact the developer at:</p><p className="contact"><a href="mailto:goldendrew02@gmail.com">desmmond01@gmail.com</a></p>
+    <h2>10. Contact</h2><p>If you have questions about this Privacy Policy, contact the developer at:</p><p className="contact"><a href="mailto:goldendrew02@gmail.com">ruthjos247@gmail.com</a></p>
     <div className="policy-note"><Sparkles size={18}/><p>WordWise is built to make learning easier while keeping your personal information private.</p></div>
   </article></main><Footer/></>;
 }
